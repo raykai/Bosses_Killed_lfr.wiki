@@ -1,0 +1,14 @@
+WoW API Code for finding the Numbers:
+
+/dump GetNumRFDungeons() 
+It gives the current number of raids.
+
+/dump GetRFDungeonInfo()
+The ID's in raid_data.lua can be found by doing GetRFDungeonInfo(x) where x is a number between 1 and 23 in the game chat.
+
+Examples:
+[823] = { numEncounters = 1, startFrom =  9}, -- Blackhand's Crucible
+/dump GetRFDungeonInfo(15) and the ID is at the top 
+!http://jupit.me/i/1b9n1f5.png(ex:)!
+
+
